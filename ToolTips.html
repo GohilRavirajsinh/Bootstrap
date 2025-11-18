@@ -1,0 +1,68 @@
+<!-- ToolTips Using in Javascript -->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Bootstrap Tooltip</title>
+    <link rel="stylesheet" href="/bootstrap.css">
+    <script src="/bootstrap.bundle.min.js"></script>
+    <style>
+        * {
+            margin: 0%;
+            padding: 0%;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <nav class="p-1 bg-info">
+            <ul class="d-flex justify-content-around list-unstyled">
+                <li class="nav-item">
+                    <a href="" data-bs-toggle="tooltip" title="Home" class="nav-link display-6">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="" data-bs-toggle="tooltip" title="About Us" class="nav-link display-6">About Us</a>
+                </li>
+                <li class="nav-item">
+                    <a href="" data-bs-toggle="tooltip" title="Gallary" class="nav-link display-6">Gallary</a>
+                </li>
+                <li class="nav-item">
+                    <a href="" data-bs-toggle="tooltip" title="Contact Us" class="nav-link display-6">Contact Us</a>
+                </li>
+                <li class="nav-item">
+                    <a href="" data-bs-toggle="tooltip" title="Help" class="nav-link display-6">Help</a>
+                </li>
+                <li class="nav-item">
+                    <a href="" data-bs-toggle="tooltip" title="Inquery" class="nav-link display-6">Inquery</a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="container-fluid ">
+        <div class="d-flex pt-5 ms-5 ">
+            <button type="button" class="btn btn-primary" data-bs-toggle="tooltip" title="Horray! Its Work">
+                Hover Here to see Tooltip Work
+            </button>
+        </div>
+        <div class="container-fluid ms-5 mt-3 d-flex justify-content-around">
+            <a href="#" data-bs-toggle="tooltip" data-bs-placement="top" title="A tag Toggle Run!">Hover to see result in a
+                Tag</a><br>
+            <a href="#" data-bs-toggle="tooltip" data-bs-placement="top" title="A tag Toggle Run!">Hover to see result in a
+                Tag</a><br>
+            <a href="#" data-bs-toggle="tooltip" data-bs-placement="top" title="A tag Toggle Run!">Hover to see result in a
+                Tag</a>
+        </div>
+    </div>
+
+</body>
+
+<script>
+    var tooltiptriggerList = [].slice.call(document.querySelectorAll('[data-bs-toggle="tooltip"]'))
+    var tooltipList = tooltiptriggerList.map(function (tooltipTriggerEl) {
+        return new bootstrap.Tooltip(tooltipTriggerEl)
+    })
+</script>
+
+</html>

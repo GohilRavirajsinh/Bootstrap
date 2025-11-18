@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ScrollSpy</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</head>
+
+<body>
+    <!-- Normal Nav Example -->
+    <!-- Creating a Navbar -->
+    <nav id="navbar-target" class="navbar bg-dark px-3 mb-3">
+        <a href="#" class="navbar-brand">Navbar</a>
+        <ul class="nav nav-pills">
+            <li class="nav-item">
+                <a href="#ScrollspyHeading1" class="nav-link">First</a>
+            </li>
+            <li class="nav-item">
+                <a href="#ScrollspyHeading2" class="nav-link">Second</a>
+            </li>
+            <li class="nav-item">
+                <a href="#ScrollspyHeading3" class="nav-link">Third</a>
+            </li>
+        </ul>
+    </nav>
+
+    <!-- Paragraphs of linikng Navbar -->
+    <div class="scrollspy-example bg-info p-3 rounded-2" data-bs-spy="scroll" data-bs-target="#navbar-target"
+        data-bs-root-margin="0px 0px -40%" data-bs-smooth-scroll="true" tabindex="0">
+        <h4 id="ScrollspyHeading1">First Heading</h4>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Accusantium, delectus ratione eligendi at dolorum
+            odio dolores impedit eius quos animi, molestias error velit veniam. Minus reprehenderit veniam aliquid aut
+            amet similique sunt facilis quos unde voluptates architecto ipsa qui error dolores iusto cum vero iste,
+            accusamus soluta quod? Deserunt, cupiditate!
+        </p>
+        <h4 id="ScrollspyHeading2">Second Heading</h4>
+        <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Optio, asperiores magni aliquid voluptatum ad
+            incidunt commodi tempore cupiditate. Autem necessitatibus dicta molestias maxime magni quis vero temporibus
+            at ipsam amet repellat animi iure dignissimos, labore, facere consectetur omnis porro quos eligendi placeat
+            nam eaque voluptatum libero. Doloremque velit illo, eius ipsum quaerat deserunt voluptate! Veritatis veniam
+            doloremque, perspiciatis eos optio mollitia, eveniet labore, ratione facilis error fuga itaque pariatur
+            debitis?
+        </p>
+        <h4 id="ScrollspyHeading3">Third Heading</h4>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolorem ab sequi, reprehenderit, dolorum doloremque
+            deserunt qui dolore illum inventore aliquid amet, aperiam exercitationem labore. Magnam deleniti est
+            similique maiores repellat totam ab aliquid dolor dolores explicabo, iusto, dolorum provident, ut aperiam!
+            Expedita sed, ipsam adipisci possimus consequuntur earum commodi porro fugit ratione non aliquam incidunt
+            temporibus facere voluptate officiis error rerum deserunt quas quidem maxime maiores nemo nulla laborum?
+            Dicta culpa magnam ipsum sapiente unde neque nisi facere nemo doloremque.
+        </p>
+    </div>
+
+    <br>
+    <!-- Nested Nav Example -->
+    <div class="row">
+        <div class="col-4 bg-info">
+            <nav id="navbar-example3" class="h-100 flex-column align-items-stretch pe-4 border-end">
+                <nav class="nav nav-pills flex-column">
+                    <a class="nav-link" href="#item-1">Item 1</a>
+                    <nav class="nav nav-pills flex-column">
+                        <a class="nav-link ms-3 my-1" href="#item-1-1">Item 1-1</a>
+                        <a class="nav-link ms-3 my-1" href="#item-1-2">Item 1-2</a>
+                    </nav>
+                    <a class="nav-link" href="#item-2">Item 2</a>
+                    <a class="nav-link" href="#item-3">Item 3</a>
+                    <nav class="nav nav-pills flex-column">
+                        <a class="nav-link ms-3 my-1" href="#item-3-1">Item 3-1</a>
+                        <a class="nav-link ms-3 my-1" href="#item-3-2">Item 3-2</a>
+                    </nav>
+                </nav>
+            </nav>
+        </div>
+
+        <div class="col-8 bg-success">
+            <div data-bs-spy="scroll" data-bs-target="#navbar-example3" data-bs-smooth-scroll="true"
+                class="scrollspy-example-2" tabindex="0">
+                <div id="item-1">
+                    <h4>Item 1</h4>
+                    <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Nam itaque pariatur ducimus odit magnam
+                        voluptatibus voluptatum natus iusto fugit facere tenetur temporibus laudantium veritatis, enim
+                        consectetur in perspiciatis minima obcaecati corporis necessitatibus quo, consequuntur laborum
+                        nemo at. Quidem, iure modi.</p>
+                    <hr>
+                </div>
+                <div id="item-1-1">
+                    <h5>Item 1-1</h5>
+                    <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Nam itaque pariatur ducimus odit magnam
+                        voluptatibus voluptatum natus iusto fugit facere tenetur temporibus laudantium veritatis, enim
+                        consectetur in perspiciatis minima obcaecati corporis necessitatibus quo, consequuntur laborum
+                        nemo at. Quidem, iure modi.</p>
+                    <hr>
+                </div>
+                <div id="item-1-2">
+                    <h5>Item 1-2</h5>
+                    <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Nam itaque pariatur ducimus odit magnam
+                        voluptatibus voluptatum natus iusto fugit facere tenetur temporibus laudantium veritatis, enim
+                        consectetur in perspiciatis minima obcaecati corporis necessitatibus quo, consequuntur laborum
+                        nemo at. Quidem, iure modi.</p>
+                    <hr>
+                </div>
+                <div id="item-2">
+                    <h4>Item 2</h4>
+                    <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Nam itaque pariatur ducimus odit magnam
+                        voluptatibus voluptatum natus iusto fugit facere tenetur temporibus laudantium veritatis, enim
+                        consectetur in perspiciatis minima obcaecati corporis necessitatibus quo, consequuntur laborum
+                        nemo at. Quidem, iure modi.</p>
+                    <hr>
+                </div>
+                <div id="item-3">
+                    <h4>Item 3</h4>
+                    <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Nam itaque pariatur ducimus odit magnam
+                        voluptatibus voluptatum natus iusto fugit facere tenetur temporibus laudantium veritatis, enim
+                        consectetur in perspiciatis minima obcaecati corporis necessitatibus quo, consequuntur laborum
+                        nemo at. Quidem, iure modi.</p>
+                    <hr>
+                </div>
+                <div id="item-3-1">
+                    <h5>Item 3-1</h5>
+                    <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Nam itaque pariatur ducimus odit magnam
+                        voluptatibus voluptatum natus iusto fugit facere tenetur temporibus laudantium veritatis, enim
+                        consectetur in perspiciatis minima obcaecati corporis necessitatibus quo, consequuntur laborum
+                        nemo at. Quidem, iure modi.</p>
+                    <hr>
+                </div>
+                <div id="item-3-2">
+                    <h5>Item 3-2</h5>
+                    <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Nam itaque pariatur ducimus odit magnam
+                        voluptatibus voluptatum natus iusto fugit facere tenetur temporibus laudantium veritatis, enim
+                        consectetur in perspiciatis minima obcaecati corporis necessitatibus quo, consequuntur laborum
+                        nemo at. Quidem, iure modi.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="row">
+        <div class="col-4 bg-success">
+            <div id="list-example" class="list-group">
+                <a class="list-group-item list-group-item-action" href="#list-item-1">Item 1</a>
+                <a class="list-group-item list-group-item-action" href="#list-item-2">Item 2</a>
+                <a class="list-group-item list-group-item-action" href="#list-item-3">Item 3</a>
+                <a class="list-group-item list-group-item-action" href="#list-item-4">Item 4</a>
+            </div>
+        </div>
+        <div class="col-8 bg-danger">
+            <div data-bs-spy="scroll" data-bs-target="#list-example" data-bs-smooth-scroll="true"
+                class="scrollspy-example" tabindex="0">
+                <h4 id="list-item-1">Item 1</h4>
+                <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Nam itaque pariatur ducimus odit magnam
+                    voluptatibus voluptatum natus iusto fugit facere tenetur temporibus laudantium veritatis, enim
+                    consectetur in perspiciatis minima obcaecati corporis necessitatibus quo, consequuntur laborum
+                    nemo at. Quidem, iure modi.</p>
+                <h4 id="list-item-2">Item 2</h4>
+                <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Nam itaque pariatur ducimus odit magnam
+                    voluptatibus voluptatum natus iusto fugit facere tenetur temporibus laudantium veritatis, enim
+                    consectetur in perspiciatis minima obcaecati corporis necessitatibus quo, consequuntur laborum
+                    nemo at. Quidem, iure modi.</p>
+                <h4 id="list-item-3">Item 3</h4>
+                <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Nam itaque pariatur ducimus odit magnam
+                    voluptatibus voluptatum natus iusto fugit facere tenetur temporibus laudantium veritatis, enim
+                    consectetur in perspiciatis minima obcaecati corporis necessitatibus quo, consequuntur laborum
+                    nemo at. Quidem, iure modi.</p>
+                <h4 id="list-item-4">Item 4</h4>
+                <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Nam itaque pariatur ducimus odit magnam
+                    voluptatibus voluptatum natus iusto fugit facere tenetur temporibus laudantium veritatis, enim
+                    consectetur in perspiciatis minima obcaecati corporis necessitatibus quo, consequuntur laborum
+                    nemo at. Quidem, iure modi.</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="row">
+        <div class="col-4 bg-dark">
+            <div id="simple-list-example" class="d-flex flex-column gap-2 simple-list-example-scrollspy text-center">
+                <a class="p-1 rounded" href="#simple-list-item-1">Item 1</a>
+                <a class="p-1 rounded" href="#simple-list-item-2">Item 2</a>
+                <a class="p-1 rounded" href="#simple-list-item-3">Item 3</a>
+                <a class="p-1 rounded" href="#simple-list-item-4">Item 4</a>
+                <a class="p-1 rounded" href="#simple-list-item-5">Item 5</a>
+            </div>
+        </div>
+        <div class="col-8 bg-secondary">
+            <div data-bs-spy="scroll" data-bs-target="#simple-list-example" data-bs-offset="0"
+                data-bs-smooth-scroll="true" class="scrollspy-example" tabindex="0">
+                <h4 id="simple-list-item-1">Item 1</h4>
+                <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Nam itaque pariatur ducimus odit magnam
+                    voluptatibus voluptatum natus iusto fugit facere tenetur temporibus laudantium veritatis, enim
+                    consectetur in perspiciatis minima obcaecati corporis necessitatibus quo, consequuntur laborum
+                    nemo at. Quidem, iure modi.</p>
+                <h4 id="simple-list-item-2">Item 2</h4>
+                <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Nam itaque pariatur ducimus odit magnam
+                    voluptatibus voluptatum natus iusto fugit facere tenetur temporibus laudantium veritatis, enim
+                    consectetur in perspiciatis minima obcaecati corporis necessitatibus quo, consequuntur laborum
+                    nemo at. Quidem, iure modi.</p>
+                <h4 id="simple-list-item-3">Item 3</h4>
+                <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Nam itaque pariatur ducimus odit magnam
+                    voluptatibus voluptatum natus iusto fugit facere tenetur temporibus laudantium veritatis, enim
+                    consectetur in perspiciatis minima obcaecati corporis necessitatibus quo, consequuntur laborum
+                    nemo at. Quidem, iure modi.</p>
+                <h4 id="simple-list-item-4">Item 4</h4>
+                <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Nam itaque pariatur ducimus odit magnam
+                    voluptatibus voluptatum natus iusto fugit facere tenetur temporibus laudantium veritatis, enim
+                    consectetur in perspiciatis minima obcaecati corporis necessitatibus quo, consequuntur laborum
+                    nemo at. Quidem, iure modi.</p>
+                <h4 id="simple-list-item-5">Item 5</h4>
+                <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Nam itaque pariatur ducimus odit magnam
+                    voluptatibus voluptatum natus iusto fugit facere tenetur temporibus laudantium veritatis, enim
+                    consectetur in perspiciatis minima obcaecati corporis necessitatibus quo, consequuntur laborum
+                    nemo at. Quidem, iure modi.</p>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
